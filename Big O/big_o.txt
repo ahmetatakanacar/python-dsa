@@ -1,0 +1,12 @@
+eğer kod1 ve kod2 isminde iki adet kod varsa;
+
+big o bu iki kodun ne kadar verimli çalıştıkları konusunda
+matematiksel olarak karşılaştırmanın bir yoludur.
+
+space complexity: bellekte kaplanan alan
+
+bir senaryodaki en iyi durum: omega
+bir senaryodaki ortalama durum: theta
+bir senaryodaki en kötü durum: omicron 
+
+https://www.bigocheatsheet.com/
